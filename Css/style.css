@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main_color: #2887FF;
+    --text-color:#0A0A0A;
+    --background-color:#FFFFFF;
+}
+body{
+     font-family: "Acme", sans-serif;
+}
+/* Navbar */
+.navbar-brand{
+    font-weight: 800;
+    font-size: 24px;
+    
+}
+.nav-link{
+    margin-left: 10px;
+    font-weight: 200;
+    font-size: 16px;
+    color: var(--text-color);
+}
+.nav-link:hover{
+    color: var(--main_color);
+}
+.btn{
+    background-color: var(--main_color);
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 20px;
+    color: var(--background-color);
+    padding: 8px 30px;
+}
+.btn:hover{
+    background-color: #15519b ;
+     color: rgb(219, 216, 216);
+
+}
+
+/* Home */
+.home{
+    width: 100%;
+    background-image: url(../imgs/blue-sky-clouds_1417-1866.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 40px;
+    padding: 60px;
+}
+.home p{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+.home h1{
+    font-size: 72px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+.playbtn{
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+/* About */
+.card{
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+.cardimg img{
+    width: 100%;
+    border-radius: 20px;
+}
+.about h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+.about p{
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115);
+    margin-bottom: 40px;
+}
+.cardText h4{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-top: 15px;
+}
+.cardText p{
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115);
+    margin-top: 10px;
+}
+.star{
+    background-color: var(--main_color);
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 600;
+    height: 30px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+/* tour */
+.tourText h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+.tourText p{
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115);
+    margin-bottom: 80px;
+}
+.card-wrapper{
+    position: relative;
+    /* overflow: hidden; */
+}
+.card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 200px;
+}
+.card i{
+    color: var(--main_color);
+    font-size: 30px;
+}
+.card-wrapper .layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  background-color: var(--main_color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  border-radius: 0px 0px 20px 20px;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.5s ease-in; 
+  padding: 20px;
+}
+
+.card-wrapper:hover .layer {
+  opacity: 1;
+  transform: translateY(0);
+}
+.layer i {
+    color: #FFFFFF;
+    font-size: 30px;
+}
+.layer h4{
+    color: #FFFFFF;
+    font-size: 30px;
+}
+.layer p {
+    font-size: medium;
+}
+/* package */
+#package{
+    padding-top: 50px;
+}
+.packagetext h4{
+    font-size: 48px;
+    font-weight: 600;
+    color: var(--text-color);
+    margin: 20px;
+    padding-top: 20px;
+}
+.packagetext p {
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115) ;
+    margin: 20px;
+    padding-top: 20px;
+}
+.showcase{
+    margin: 20px;
+    background-image: url(../imgs/imgi_6_showcase2.jpg);
+    width: 100%;
+    height: 60px;
+    background-position: center;
+    background-size: cover;
+}
+.showcase button{
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+/* overall */
+.overall{
+   padding-top: 40px;
+   padding-bottom: 20px;
+}
+.overall .card{
+    background-color: #F3F4F6;
+}
+.overall .card h2{
+    font-size: 80px;
+    font-weight: 500;
+    color: var(--main_color);
+
+}
+.overall .card p{
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115) ;
+}
+/* discove */
+.discovertext h2{
+    font-size: 40px;
+    font-family: 700;
+    color: var(--text-color);
+}
+.discovertext p{
+    font-size: 16px;
+    font-weight: 400;
+    color: RGB(115, 115, 115);
+}
+.discover .card {
+  border: none;
+  box-shadow: none;
+  transition: all 0.3s ease-in-out; 
+}
+
+.discover .card:hover {
+  border: 0px solid #0A0A0A;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+}
+
+.discover h4{
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-top: 12px;
+}
+.discover p{
+    font-size: 16px;
+    font-weight: 400;
+    color: RGB(115, 115, 115);
+
+}
+/* contact */
+.contact{
+    background-color: #F3F4F6;
+    margin-top: 40px;
+    padding: 20px;
+}
+.contact ul {
+    list-style: none;
+}
+#texthead{
+    color: var(--text-color);
+    font-size: 28px;
+    font-weight: 800;
+
+
+}
+.contact p{
+    font-size: 16px;
+    font-weight: 400;
+    color:RGB(115, 115, 115) ;
+    margin-top: 10px;
+}
+.contact a{
+    text-decoration: none;
+    color:RGB(115, 115, 115) ;
+
+}
+.icon li i {
+    background-color: var(--main_color);
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+}
+#btn{
+    background-color: var(--main_color);
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+}
+#input{
+    border: 1px solid RGB(115, 115, 115) ;
+    border-radius: 5px;
+    padding: 5px;
+
+}
+.contactinfo{
+    color:RGB(115, 115, 115)  ;
+}
